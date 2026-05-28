@@ -1,0 +1,89 @@
+/* =========================================
+   DESKTOP STYLES
+   ========================================= */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: #0d1b2a;
+  width: 100%;
+}
+
+.stat-item {
+  padding: 52px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stat-item:last-child {
+  border-right: none;
+}
+
+.stat-number {
+  color: #c9a84c;
+  font-size: 56px;
+  font-weight: 300;
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.stat-label {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 992px) {
+  /* Tablet Adjustments */
+  .stats {
+    grid-template-columns: repeat(2, 1fr); /* 4 columns to 2x2 grid */
+  }
+
+  .stat-item {
+    padding: 40px 32px;
+    /* Add a bottom border to the top row for separation */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08); 
+  }
+
+  /* Remove right border on every 2nd item (end of the row) */
+  .stat-item:nth-child(2n) {
+    border-right: none;
+  }
+
+  /* Remove bottom border on the last two items (bottom row) */
+  .stat-item:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile Phone Adjustments */
+  .stats {
+    grid-template-columns: 1fr; /* Stack into a single vertical column */
+  }
+
+  .stat-item {
+    padding: 36px 20px;
+    align-items: center; /* Center everything on mobile for a better look */
+    text-align: center;
+    border-right: none; /* No vertical lines needed on mobile */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08); /* Horizontal dividers */
+  }
+
+  /* Ensure the very last item has no border at all */
+  .stat-item:last-child {
+    border-bottom: none;
+  }
+
+  .stat-number {
+    font-size: 48px; /* Slightly scale down massive numbers */
+  }
+}

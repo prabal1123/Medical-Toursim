@@ -1,0 +1,152 @@
+/* =========================================
+   DESKTOP STYLES
+   ========================================= */
+.sp-page {
+  width: 100%;
+}
+
+.sp-hero {
+  background-color: #0d1b2a;
+  padding: 100px 60px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.sp-tag {
+  color: #c9a84c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.sp-title {
+  font-size: 60px;
+  font-weight: 700;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  line-height: 1.1;
+}
+
+.sp-subtitle {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 16px;
+  max-width: 580px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.sp-body {
+  background-color: #f5f0eb;
+  padding: 80px 60px;
+}
+
+.sp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.sp-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.sp-card:hover {
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+  border-color: #c9a84c;
+}
+
+.sp-icon {
+  font-size: 32px;
+}
+
+.sp-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.sp-desc {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+  flex: 1;
+}
+
+.sp-link {
+  color: #c9a84c;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 4px;
+  transition: color 0.2s;
+}
+
+.sp-link:hover {
+  color: #b8932e;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 992px) {
+  /* Tablet Adjustments */
+  .sp-hero {
+    padding: 80px 40px;
+  }
+  
+  .sp-title {
+    font-size: 48px;
+  }
+
+  .sp-body {
+    padding: 60px 40px;
+  }
+
+  .sp-grid {
+    grid-template-columns: repeat(2, 1fr); /* 3 columns down to 2 columns */
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile Phone Adjustments */
+  .sp-hero {
+    padding: 60px 20px;
+  }
+
+  .sp-title {
+    font-size: 36px;
+  }
+
+  .sp-subtitle {
+    font-size: 15px; /* Slightly smaller text */
+  }
+
+  .sp-body {
+    padding: 50px 20px;
+  }
+
+  .sp-grid {
+    grid-template-columns: 1fr; /* Stack cards into a single vertical column */
+    gap: 16px;
+  }
+
+  .sp-card {
+    padding: 28px 24px; /* Tighter padding inside cards for mobile */
+  }
+}

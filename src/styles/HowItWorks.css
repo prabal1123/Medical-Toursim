@@ -1,0 +1,243 @@
+/* =========================================
+   DESKTOP STYLES
+   ========================================= */
+.how-it-works {
+  background-color: #f5f0eb;
+  padding: 80px 60px;
+}
+
+.hiw-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 64px;
+}
+
+.hiw-tag {
+  color: #c9a84c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hiw-title {
+  font-size: 52px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.hiw-subtitle {
+  color: #555;
+  font-size: 15px;
+  max-width: 520px;
+  text-align: center;
+}
+
+.hiw-divider {
+  width: 48px;
+  height: 2px;
+  background-color: #c9a84c;
+  margin-top: 4px;
+}
+
+/* Timeline circles + connecting lines */
+.hiw-timeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 32px;
+  padding: 0 20px;
+}
+
+.hiw-step {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  position: relative;
+}
+
+.hiw-step:last-child {
+  flex: 0;
+}
+
+.hiw-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1.5px solid #c9a84c;
+  color: #c9a84c;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f0eb;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.hiw-line {
+  flex: 1;
+  height: 1px;
+  background-color: #ccc;
+  margin: 0 4px;
+}
+
+/* Labels under timeline */
+.hiw-labels {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  margin-bottom: 56px;
+  padding: 0 4px;
+}
+
+.hiw-label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hiw-step-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.hiw-step-desc {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.hiw-footer {
+  display: flex;
+  justify-content: center;
+}
+
+.hiw-btn {
+  background: transparent;
+  border: 1.5px solid #1a1a2e;
+  color: #1a1a2e;
+  padding: 14px 36px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.hiw-btn:hover {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 992px) {
+  /* Tablet Adjustments */
+  .how-it-works {
+    padding: 80px 40px;
+  }
+  
+  .hiw-title {
+    font-size: 42px;
+  }
+
+  .hiw-labels {
+    gap: 8px; /* Tighter gap so 6 items fit better */
+  }
+  
+  .hiw-step-title {
+    font-size: 14px; /* Slightly smaller text for tablet */
+  }
+  
+  .hiw-step-desc {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile Phone Adjustments */
+  .how-it-works {
+    padding: 50px 20px;
+  }
+  
+  .hiw-header {
+    margin-bottom: 40px;
+  }
+
+  .hiw-title {
+    font-size: 32px;
+  }
+
+  /* 1. Hide the horizontal graphic entirely on mobile */
+  .hiw-timeline {
+    display: none;
+  }
+
+  /* 2. Convert the label grid into a single-column vertical timeline */
+  .hiw-labels {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 0;
+    text-align: left;
+    /* Initialize a CSS counter to replace the circles we just hid */
+    counter-reset: step-counter; 
+  }
+
+  /* 3. Shift the text over to make room for the new vertical circles */
+  .hiw-label {
+    position: relative;
+    padding-left: 64px; 
+    align-items: flex-start;
+  }
+
+  /* 4. Draw the circles using CSS pseudo-elements (counts up automatically) */
+  .hiw-label::before {
+    counter-increment: step-counter;
+    content: counter(step-counter);
+    position: absolute;
+    left: 0;
+    top: -4px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1.5px solid #c9a84c;
+    color: #c9a84c;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f0eb;
+    z-index: 2;
+  }
+
+  /* 5. Draw the vertical connecting line between the circles */
+  .hiw-label:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 20px; /* Center under the 42px circle */
+    top: 38px; /* Start below the circle */
+    bottom: -32px; /* Stretch through the gap to the next circle */
+    width: 1px;
+    background-color: #ccc;
+    z-index: 1;
+  }
+
+  /* Full width button on mobile */
+  .hiw-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

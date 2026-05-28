@@ -1,0 +1,212 @@
+/* =========================================
+   DESKTOP STYLES
+   ========================================= */
+.patient-stories {
+  background-color: #f5f0eb;
+  padding: 100px 60px;
+}
+
+.ps-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 60px;
+}
+
+.ps-tag {
+  color: #c9a84c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.ps-title {
+  font-size: 52px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.ps-subtitle {
+  color: #555;
+  font-size: 15px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.ps-divider {
+  width: 48px;
+  height: 2px;
+  background-color: #c9a84c;
+  margin-top: 4px;
+}
+
+.ps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.ps-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.ps-card:hover {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+.ps-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+}
+
+.ps-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.4s ease;
+}
+
+.ps-card:hover .ps-img {
+  transform: scale(1.04);
+}
+
+.ps-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #c9a84c;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.ps-play:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+  background-color: #b8932e;
+}
+
+.ps-play-icon {
+  color: #1a1a2e;
+  font-size: 18px;
+  margin-left: 3px;
+}
+
+.ps-info {
+  padding: 24px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ps-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ps-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.ps-country {
+  font-size: 13px;
+  color: #555;
+}
+
+.ps-procedure {
+  color: #c9a84c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.ps-quote {
+  color: #444;
+  font-size: 14px;
+  line-height: 1.7;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 992px) {
+  /* Tablet Adjustments */
+  .patient-stories {
+    padding: 80px 40px;
+  }
+  
+  .ps-title {
+    font-size: 42px;
+  }
+
+  .ps-grid {
+    grid-template-columns: repeat(2, 1fr); /* 3 columns to 2 columns */
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile Phone Adjustments */
+  .patient-stories {
+    padding: 50px 20px;
+  }
+  
+  .ps-header {
+    margin-bottom: 40px;
+  }
+
+  .ps-title {
+    font-size: 32px;
+  }
+
+  .ps-grid {
+    grid-template-columns: 1fr; /* Stack cards vertically */
+    gap: 20px;
+  }
+
+  .ps-img-wrap {
+    height: 260px; /* Reduce image height slightly to save vertical space on phones */
+  }
+
+  .ps-info {
+    padding: 20px 24px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Small Mobile Devices */
+  .ps-img-wrap {
+    height: 220px;
+  }
+  
+  .ps-name-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}

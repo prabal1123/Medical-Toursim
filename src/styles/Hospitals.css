@@ -1,0 +1,170 @@
+/* =========================================
+   DESKTOP STYLES
+   ========================================= */
+.hospitals {
+  background-color: #f5f0eb;
+  padding: 100px 60px;
+}
+
+.hospitals-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 60px;
+}
+
+.hospitals-tag {
+  color: #c9a84c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hospitals-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+
+.hospitals-subtitle {
+  color: #555;
+  font-size: 15px;
+  max-width: 560px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.hospitals-divider {
+  width: 48px;
+  height: 2px;
+  background-color: #c9a84c;
+  margin-top: 4px;
+}
+
+.hospitals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.hospital-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.hospital-card:hover {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+  transform: translateY(-3px);
+}
+
+.hospital-img-wrap {
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+}
+
+.hospital-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.hospital-card:hover .hospital-img {
+  transform: scale(1.04);
+}
+
+.hospital-info {
+  padding: 24px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hospital-accreditation {
+  color: #c9a84c;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.hospital-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.hospital-location {
+  color: #666;
+  font-size: 14px;
+}
+
+.hospital-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #1a1a2e;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.hospital-link:hover {
+  color: #c9a84c;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 992px) {
+  /* Tablet Adjustments */
+  .hospitals {
+    padding: 80px 40px;
+  }
+  
+  .hospitals-grid {
+    grid-template-columns: repeat(2, 1fr); /* Change from 3 columns to 2 */
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile Phone Adjustments */
+  .hospitals {
+    padding: 50px 20px; /* Reduce massive padding */
+  }
+
+  .hospitals-header {
+    margin-bottom: 40px;
+  }
+
+  .hospitals-title {
+    font-size: 32px; /* Scale down the title */
+  }
+
+  .hospitals-grid {
+    grid-template-columns: 1fr; /* Stack cards into a single column */
+    gap: 20px;
+  }
+
+  .hospital-img-wrap {
+    height: 240px; /* Slightly shorter images on mobile to save vertical space */
+  }
+
+  .hospital-info {
+    padding: 20px 20px 24px;
+  }
+
+  .hospital-name {
+    font-size: 20px;
+  }
+}

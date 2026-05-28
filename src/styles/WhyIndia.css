@@ -1,0 +1,189 @@
+/* =========================================
+   DESKTOP STYLES
+   ========================================= */
+.why-india {
+  background-color: #0d1b2a;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 100px 60px;
+  width: 100%;
+}
+
+.why-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 420px;
+}
+
+.why-tag {
+  color: #c9a84c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.why-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+
+.why-desc {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.why-divider {
+  width: 40px;
+  height: 2px;
+  background-color: #c9a84c;
+}
+
+.why-footnote {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 12px;
+  line-height: 1.6;
+  max-width: 360px;
+}
+
+/* Table */
+.why-right {
+  flex: 1.2;
+}
+
+.why-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.why-table thead tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.why-table th {
+  padding: 16px 24px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.45);
+  text-align: left;
+}
+
+.col-india,
+.col-abroad {
+  text-align: right;
+}
+
+.why-table tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 0.15s;
+}
+
+.why-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.why-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.td-name {
+  padding: 22px 24px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.td-india {
+  padding: 22px 24px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #c9a84c;
+  text-align: right;
+}
+
+.td-abroad {
+  padding: 22px 24px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.3);
+  text-decoration: line-through;
+  text-align: right;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 992px) {
+  /* Tablet Adjustments */
+  .why-india {
+    flex-direction: column; /* Stack left text and right table vertically */
+    align-items: flex-start;
+    padding: 80px 40px;
+    gap: 48px;
+  }
+  
+  .why-left {
+    max-width: 100%;
+  }
+
+  .why-right {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile Phone Adjustments */
+  .why-india {
+    padding: 50px 20px;
+    gap: 32px;
+  }
+
+  .why-title {
+    font-size: 36px;
+  }
+
+  .why-right {
+    /* Allow the table to be swipeable left/right on mobile */
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch; 
+    padding-bottom: 8px; /* Room for the scrollbar */
+  }
+
+  .why-table {
+    min-width: 500px; /* Forces table to stay wide so it doesn't squish data */
+  }
+
+  /* Reduce padding inside table cells to save space on mobile */
+  .why-table th,
+  .td-name,
+  .td-india,
+  .td-abroad {
+    padding: 16px 16px; 
+  }
+  
+  .td-india {
+    font-size: 16px; /* Slightly smaller for mobile layout */
+  }
+}
+
+@media (max-width: 480px) {
+  /* Small Mobile Adjustments */
+  .why-title {
+    font-size: 32px;
+  }
+  
+  .why-desc {
+    font-size: 14px;
+  }
+}

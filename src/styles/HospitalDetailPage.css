@@ -1,0 +1,359 @@
+/* ── Not Found ── */
+.hdp-not-found {
+  text-align: center;
+  padding: 100px 24px;
+}
+
+/* ── Hero ── */
+.hdp-hero {
+  background-color: #0b1a2e;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px;
+  min-height: 420px;
+  box-sizing: border-box;
+}
+
+.hdp-hero-left {
+  flex: 1;
+  max-width: 520px;
+}
+
+.hdp-accreditation {
+  color: #c9a84c;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 16px;
+}
+
+.hdp-name {
+  font-family: 'Georgia', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.hdp-meta {
+  color: #adc0d4;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.hdp-tagline {
+  color: #ccd6e0;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 460px;
+}
+
+.hdp-hero-right {
+  flex: 1;
+  max-width: 580px;
+}
+
+.hdp-hero-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* ── Body ── */
+.hdp-body {
+  background: #f5f2ed;
+  display: flex;
+  gap: 40px;
+  padding: 60px 80px;
+  box-sizing: border-box;
+  align-items: flex-start;
+}
+
+.hdp-body-left {
+  flex: 1;
+}
+
+/* ── Section ── */
+.hdp-section {
+  margin-bottom: 52px;
+}
+
+.hdp-section-title {
+  font-family: 'Georgia', serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.hdp-divider {
+  width: 48px;
+  height: 2px;
+  background: #c9a84c;
+  margin-bottom: 24px;
+}
+
+/* ── Facilities ── */
+.hdp-facilities-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 32px;
+}
+
+.hdp-facility-item {
+  font-size: 0.95rem;
+  color: #333;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hdp-check {
+  color: #c9a84c;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+/* ── Specialties ── */
+.hdp-specialties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hdp-specialty-tag {
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  padding: 6px 18px;
+  font-size: 0.9rem;
+  color: #333;
+  background: #fff;
+}
+
+/* ── Doctors ── */
+.hdp-doctors {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hdp-doctor-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.hdp-doctor-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #0b1a2e;
+  color: #c9a84c;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-family: 'Georgia', serif;
+}
+
+.hdp-doctor-name {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 1rem;
+}
+
+.hdp-doctor-role {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.hdp-doctor-exp {
+  color: #c9a84c;
+  font-size: 0.85rem;
+}
+
+/* ── Sidebar ── */
+.hdp-sidebar {
+  width: 320px;
+  flex-shrink: 0;
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px 24px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  position: sticky;
+  top: 90px;
+}
+
+.hdp-form-tag {
+  color: #c9a84c;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 10px;
+}
+
+.hdp-form-title {
+  font-family: 'Georgia', serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+.hdp-form-sub {
+  color: #666;
+  font-size: 0.88rem;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.hdp-label {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #888;
+  margin-bottom: 6px;
+  margin-top: 14px;
+}
+
+.hdp-input {
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 0.92rem;
+  color: #333;
+  outline: none;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.hdp-input:focus {
+  border-color: #c9a84c;
+}
+
+.hdp-textarea {
+  height: 90px;
+  resize: vertical;
+}
+
+.hdp-row {
+  display: flex;
+  gap: 12px;
+}
+
+.hdp-col {
+  flex: 1;
+}
+
+.hdp-upload {
+  margin-top: 16px;
+  border: 1px dashed #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #555;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hdp-upload-hint {
+  color: #aaa;
+  font-size: 0.78rem;
+}
+
+.hdp-submit {
+  width: 100%;
+  margin-top: 20px;
+  background: #c9a84c;
+  color: #fff;
+  border: none;
+  padding: 13px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: background 0.2s;
+}
+
+.hdp-submit:hover {
+  background: #b8943e;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 992px) {
+  /* Tablet Adjustments */
+  .hdp-hero {
+    padding: 60px 40px;
+    gap: 32px;
+  }
+  .hdp-body {
+    padding: 50px 40px;
+    gap: 32px;
+  }
+  .hdp-sidebar {
+    width: 280px; /* Shrink sidebar slightly on tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile Phone Adjustments */
+  .hdp-hero {
+    flex-direction: column;
+    padding: 40px 24px;
+    text-align: center;
+  }
+  
+  .hdp-hero-left, 
+  .hdp-hero-right {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .hdp-hero-img {
+    height: 260px; /* Prevent image from being too tall on mobile */
+  }
+
+  .hdp-body {
+    flex-direction: column;
+    padding: 40px 24px;
+  }
+  
+  .hdp-sidebar {
+    width: 100%;
+    position: static; /* Disable sticky sidebar so user can scroll past it */
+  }
+  
+  .hdp-facilities-grid {
+    grid-template-columns: 1fr; /* Stack facilities into one column */
+  }
+
+  .hdp-row {
+    flex-direction: column; /* Stack side-by-side form inputs (like First/Last name) */
+    gap: 0; 
+  }
+}
+
+@media (max-width: 480px) {
+  /* Small Mobile Adjustments */
+  .hdp-hero-img {
+    height: 200px;
+  }
+
+  .hdp-doctor-card {
+    flex-direction: column;
+    align-items: flex-start; /* Move avatar above text on very small screens */
+    gap: 12px;
+  }
+}

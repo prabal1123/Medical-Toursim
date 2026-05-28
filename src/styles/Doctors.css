@@ -1,0 +1,207 @@
+.doctors {
+  background-color: #f5f0eb;
+  padding: 100px 60px;
+}
+
+.doctors-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 60px;
+}
+
+.doctors-tag {
+  color: #c9a84c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.doctors-title {
+  font-size: 52px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.doctors-subtitle {
+  color: #555;
+  font-size: 15px;
+  max-width: 560px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.doctors-divider {
+  width: 48px;
+  height: 2px;
+  background-color: #c9a84c;
+  margin-top: 4px;
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.doctor-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px 24px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.doctor-card:hover {
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+.doctor-img-wrap {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 8px;
+  flex-shrink: 0;
+}
+
+.doctor-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.doctor-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+.doctor-specialty {
+  color: #c9a84c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.doctor-hospital {
+  color: #444;
+  font-size: 14px;
+  text-align: center;
+}
+
+.doctor-experience {
+  color: #888;
+  font-size: 13px;
+  text-align: center;
+}
+
+.doctor-btn {
+  margin-top: 12px;
+  width: 100%;
+  background: transparent;
+  border: 1.5px solid #1a1a2e;
+  color: #1a1a2e;
+  padding: 11px 0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.doctor-btn:hover {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+/* ── Tablet (≤ 1024px) ── */
+@media (max-width: 1024px) {
+  .doctors {
+    padding: 80px 40px;
+  }
+
+  .doctors-title {
+    font-size: 40px;
+  }
+
+  .doctors-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .doctors-header {
+    margin-bottom: 48px;
+  }
+}
+
+/* ── Mobile (≤ 640px) ── */
+@media (max-width: 640px) {
+  .doctors {
+    padding: 60px 20px;
+  }
+
+  .doctors-header {
+    margin-bottom: 36px;
+    gap: 10px;
+  }
+
+  .doctors-title {
+    font-size: 28px;
+  }
+
+  .doctors-subtitle {
+    font-size: 14px;
+  }
+
+  .doctors-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .doctor-card {
+    padding: 24px 16px 20px;
+    gap: 8px;
+  }
+
+  .doctor-img-wrap {
+    width: 80px;
+    height: 80px;
+  }
+
+  .doctor-name {
+    font-size: 15px;
+  }
+
+  .doctor-specialty {
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .doctor-hospital {
+    font-size: 12px;
+  }
+
+  .doctor-experience {
+    font-size: 11px;
+  }
+
+  .doctor-btn {
+    font-size: 12px;
+    padding: 10px 0;
+    margin-top: 8px;
+  }
+}

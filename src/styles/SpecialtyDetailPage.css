@@ -1,0 +1,316 @@
+/* =========================================
+   DESKTOP STYLES
+   ========================================= */
+.sdp-page {
+  width: 100%;
+  background-color: #f5f0eb;
+}
+
+.sdp-notfound {
+  padding: 100px 60px;
+  text-align: center;
+}
+
+/* Hero */
+.sdp-hero {
+  background-color: #0d1b2a;
+  padding: 100px 60px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.sdp-tag {
+  color: #c9a84c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.sdp-title {
+  font-size: 64px;
+  font-weight: 700;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  line-height: 1.1;
+}
+
+.sdp-tagline {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 16px;
+  max-width: 560px;
+  line-height: 1.7;
+}
+
+/* Body layout */
+.sdp-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+  padding: 80px 60px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.sdp-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.sdp-right {
+  width: 400px;
+  flex-shrink: 0;
+}
+
+.sdp-form-sticky {
+  position: sticky;
+  top: 100px;
+}
+
+/* Sections */
+.sdp-section-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+  margin-bottom: 12px;
+}
+
+.sdp-section-line {
+  width: 40px;
+  height: 2px;
+  background-color: #c9a84c;
+  margin-bottom: 24px;
+}
+
+.sdp-about {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+/* Features grid */
+.sdp-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.sdp-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.sdp-check {
+  color: #c9a84c;
+  font-size: 15px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Costs */
+.sdp-costs {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.sdp-cost-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.sdp-cost-row:last-child {
+  border-bottom: none;
+}
+
+.sdp-cost-name {
+  font-size: 15px;
+  color: #333;
+}
+
+.sdp-cost-range {
+  font-size: 16px;
+  font-weight: 600;
+  color: #c9a84c;
+}
+
+/* Hospitals */
+.sdp-hospitals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.sdp-hospital-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.sdp-hospital-img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.sdp-hospital-acc {
+  color: #c9a84c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 14px 16px 4px;
+}
+
+.sdp-hospital-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a2e;
+  padding: 0 16px;
+  font-family: Georgia, serif;
+}
+
+.sdp-hospital-city {
+  font-size: 13px;
+  color: #888;
+  padding: 4px 16px 16px;
+}
+
+/* Doctors */
+.sdp-doctors {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.sdp-doctor-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.sdp-doctor-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 4px;
+}
+
+.sdp-doctor-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a2e;
+  font-family: Georgia, serif;
+}
+
+.sdp-doctor-spec {
+  font-size: 12px;
+  color: #888;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 992px) {
+  /* Tablet Adjustments */
+  .sdp-hero {
+    padding: 80px 40px;
+  }
+  
+  .sdp-title {
+    font-size: 48px;
+  }
+
+  .sdp-body {
+    padding: 60px 40px;
+    gap: 32px;
+  }
+
+  .sdp-right {
+    width: 320px; /* Shrink right sidebar width */
+  }
+
+  .sdp-hospitals {
+    grid-template-columns: repeat(2, 1fr); /* 3 down to 2 columns */
+  }
+
+  .sdp-doctors {
+    grid-template-columns: repeat(2, 1fr); /* 4 down to 2 columns */
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile Phone Adjustments */
+  .sdp-hero {
+    padding: 60px 20px;
+  }
+
+  .sdp-title {
+    font-size: 36px;
+  }
+
+  .sdp-body {
+    flex-direction: column; /* Stack left content and right sidebar */
+    padding: 50px 20px;
+  }
+
+  .sdp-left {
+    gap: 48px; /* Slightly tighter gap between sections */
+  }
+
+  .sdp-right {
+    width: 100%; /* Make sidebar full width */
+  }
+
+  .sdp-form-sticky {
+    position: static; /* Disable sticky so it scrolls normally on mobile */
+  }
+
+  .sdp-features {
+    grid-template-columns: 1fr; /* Stack features vertically */
+  }
+
+  .sdp-hospitals {
+    grid-template-columns: 1fr; /* Stack hospitals vertically */
+  }
+}
+
+@media (max-width: 480px) {
+  /* Small Mobile Devices */
+  .sdp-title {
+    font-size: 32px;
+  }
+
+  .sdp-cost-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 16px 20px;
+  }
+
+  .sdp-doctors {
+    grid-template-columns: 1fr; /* Stack doctors vertically */
+  }
+}
